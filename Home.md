@@ -1,6 +1,5 @@
 # EMSG 消息服务说明
 
-    2013年开始对openfire进行深度研究，并很快将目光转向了更佳优秀的ejabberd，
-为了给某孵化器中众多IM相关创业项目提底层供技术支持，开始了ejabberd的扩展之旅，
-阅读并修改了大量ejabberd的代码后发现它并没有想象中那么好，至少在当时的版本中还有很多问题需要处理，特别是在移动互联网场景中。
+[协议标准](https://github.com/emsg/docs/wiki/Protocol-Standard)
 
+[消息实例](https://github.com/emsg/docs/wiki/Message-Instance-Reference)
