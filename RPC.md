@@ -183,7 +183,8 @@
   "service": "emsg_group",
   "method": "reload",
   "params": {
-    "gid":"群ID"
+    "gid":"群ID",
+    "domain":"jid中的domain"
   }
 }
 输出参数：
