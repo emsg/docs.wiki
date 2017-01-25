@@ -179,11 +179,10 @@
 输入参数：gid 为群ID
 {
   "sn": "9966554",
+  "token":"配置在/etc/sara/conf.json 中的 license",
   "service": "emsg_group",
   "method": "reload",
   "params": {
-    "domain":"群所在域",
-    "license":"是注册这个域时，由系统产生的，可以在后台得到",
     "gid":"群ID"
   }
 }
@@ -205,17 +204,13 @@
 
 **2 当前在线用户总数**
 <p>返回每个节点的 session 总数,可以用在后台统计和软负载依据等</p>
-<p></p>
 <pre><code>
-注意：输入参数中，是两种认证方式，如果都传则以 domain+license 方式优先，
 {
   "sn":"121212",
+  "token":"配置在/etc/sara/conf.json 中的 license",
   "service":"emsg_session",
   "method":"session_counter",
-  "params":{
-    "domain":"test.com",
-    "license":"123456",
-  }
+  "params":{}
 }
 
 输出参数：
@@ -244,11 +239,10 @@
 注意：输入参数中，是两种认证方式，如果都传则以 domain+license 方式优先，
 {
   "sn":"121212",
+  "token":"配置在/etc/sara/conf.json 中的 license",
   "service":"emsg_session",
   "method":"is_online",
   "params":{
-    "domain":"test.com",
-    "license":"123456",
     "uid":"userb"
   }
 }
@@ -257,8 +251,7 @@
 成功：
 {
   "sn":"121212",
-  "success":true,
-  "entity":true 表示在线 / false 表示不在线 
+  "success":true
 }
 
 失败：
