@@ -190,8 +190,7 @@
 成功：
 {
   "sn":"9966554",
-  "success":"true",
-  "entity":"ok"
+  "success":"true"
 }
 失败：
 {
