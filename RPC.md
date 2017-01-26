@@ -209,7 +209,7 @@
   "sn":"121212",
   "token":"配置在/etc/sara/conf.json 中的 accesstoken",
   "service":"emsg_session",
-  "method":"session_counter",
+  "method":"counter",
   "params":{}
 }
 
@@ -241,7 +241,7 @@
   "sn":"121212",
   "token":"配置在/etc/sara/conf.json 中的 accesstoken",
   "service":"emsg_session",
-  "method":"is_online",
+  "method":"isonline",
   "params":{
     "uid":"userb"
   }
