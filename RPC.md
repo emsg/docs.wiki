@@ -179,7 +179,7 @@
 输入参数：gid 为群ID
 {
   "sn": "9966554",
-  "token":"配置在/etc/sara/conf.json 中的 license",
+  "token":"配置在/etc/sara/conf.json 中的 accesstoken",
   "service": "emsg_group",
   "method": "reload",
   "params": {
@@ -207,7 +207,7 @@
 <pre><code>
 {
   "sn":"121212",
-  "token":"配置在/etc/sara/conf.json 中的 license",
+  "token":"配置在/etc/sara/conf.json 中的 accesstoken",
   "service":"emsg_session",
   "method":"session_counter",
   "params":{}
@@ -239,7 +239,7 @@
 注意：输入参数中，是两种认证方式，如果都传则以 domain+license 方式优先，
 {
   "sn":"121212",
-  "token":"配置在/etc/sara/conf.json 中的 license",
+  "token":"配置在/etc/sara/conf.json 中的 accesstoken",
   "service":"emsg_session",
   "method":"is_online",
   "params":{
