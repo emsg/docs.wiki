@@ -243,7 +243,7 @@
   "service":"emsg_session",
   "method":"isonline",
   "params":{
-    "uid":"userb"
+    "jid":"uid@domain"
   }
 }
 
