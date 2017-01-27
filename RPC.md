@@ -236,7 +236,6 @@
 <p>判断指定用户当前是否在线</p>
 <p></p>
 <pre><code>
-注意：输入参数中，是两种认证方式，如果都传则以 domain+license 方式优先，
 {
   "sn":"121212",
   "token":"配置在/etc/sara/conf.json 中的 accesstoken",
